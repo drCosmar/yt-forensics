@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["event_id", "timestamp_utc", "source", "sequence", "request", "response", "derived", "integrity"],
+  "properties": {
+    "event_id": {"type": "string"},
+    "timestamp_utc": {"type": "string"},
+    "source": {"enum": ["har", "proxy"]},
+    "sequence": {"type": "integer"},
+    "request": {"type": "object"},
+    "response": {"type": "object"},
+    "derived": {"type": "object"},
+    "integrity": {"type": "object"}
+  }
+}
